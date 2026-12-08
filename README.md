@@ -4,12 +4,6 @@ SavsoftQuiz is a self-hosted web application for building quizzes, managing part
 
 UI4 brings the approved blue-gray interface to the question editors, quiz editor, quiz start screen, and older management forms. The interface uses locally hosted Lexend, alternating table rows, and a slide-out menu on mobile. Quiz editors can choose whether participants may pause and resume an attempt.
 
-## Download
-
-**[Download the full release](https://github.com/wootje/savsoftquiz_v5.1_wootje-edit/releases/download/v5.2.0-ui4/SavsoftQuiz-5.2.0-UI4-Full-Release.zip)**
-
-The ZIP contains the complete PHP application source, dependencies, and database schema. See the [5.2.0 UI4 release](https://github.com/wootje/savsoftquiz_v5.1_wootje-edit/releases/tag/v5.2.0-ui4) for this version or [browse all releases](https://github.com/wootje/savsoftquiz_v5.1_wootje-edit/releases) for newer versions.
-
 ## Screenshots
 
 Screenshots show the English interface with example users and questions.
@@ -75,7 +69,7 @@ In **Email**, configure PHP mail or SMTP, send a test message, and set the share
 
 ## Release notes
 
-See [what changed in 5.2.0 UI4](RELEASE-NOTES.md). The optional Dutch question bank and the Skyline image repair are separate downloads.
+See [what changed in 5.2.0 UI4](RELEASE-NOTES.md).
 
 ## License
 
