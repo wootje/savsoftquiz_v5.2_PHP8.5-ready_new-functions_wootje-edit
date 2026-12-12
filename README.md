@@ -1,4 +1,4 @@
-# SavsoftQuiz wootje Edit 5.2.0 UI4
+# SavsoftQuiz wootje Edit 5.2.1 UI4
 
 SavsoftQuiz is a self-hosted web application for building quizzes, managing participants, and reviewing results. It supports five question types, user groups, public quizzes, study materials, printable certificates, and question imports from spreadsheets and Word documents.
 
